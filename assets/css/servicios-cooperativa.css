@@ -1,0 +1,157 @@
+/* Estilos para servicio-card (equivalente a product-card__two) */
+.servicio-card {
+  margin-bottom: 30px;
+}
+
+.servicio-card__image {
+  position: relative;
+}
+
+.servicio-card__image > img {
+  width: 100%;
+}
+
+.servicio-card__content {
+  text-align: center;
+  border: 2px solid #f4f4f4;
+  border-top: 0;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.servicio-card__content h3 {
+  font-size: 20px;
+  font-family: var(--special-font);
+  color: var(--thm-black);
+  margin: 0;
+  margin-bottom: 15px;
+}
+
+.servicio-card__content h3 a {
+  color: inherit;
+  transition: all 500ms ease;
+}
+
+.servicio-card__content h3 a:hover {
+  color: var(--thm-base);
+}
+
+/* Estilos para servicio-item (equivalente a flip-box-prod) */
+.servicio-item {
+  background-color: transparent;
+  perspective: 1000px;
+  margin-bottom: 30px;
+  height: 300px;
+}
+
+.servicio-item-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.servicio-item:hover .servicio-item-inner {
+  transform: rotateY(180deg);
+}
+
+.servicio-item-front, .servicio-item-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  background-size: cover;
+  background-position: center;
+  min-height: 300px;
+}
+
+.servicio-item-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.servicio-item-back {
+  background-color: #383A39;
+  color: white;
+  padding: 20px;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.servicio-item .h2center {
+  margin: 0;
+  color: #fff;
+  font-family: var(--special-font);
+  font-size: 30px;
+  line-height: 1.1;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* Estilos para servicios-cooperativa (equivalente a products-page) */
+.servicios-cooperativa {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+@media (min-width: 1200px) {
+  .servicios-cooperativa {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
+
+/* Estilos para servicios-electricos (equivalente a featured-products) */
+.servicios-electricos {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+@media (min-width: 1200px) {
+  .servicios-electricos {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
+
+/* Estilos para detalle_servicio (equivalente a product_detail) */
+.detalle_servicio {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.detalle_servicio_imagen {
+  margin-bottom: 30px;
+}
+
+.detalle_servicio_imagen img {
+  width: 100%;
+}
+
+.detalle_servicio_contenido {
+  padding: 30px;
+}
+
+.detalle_servicio_contenido h2 {
+  font-size: 30px;
+  font-family: var(--special-font);
+  color: var(--thm-black);
+  margin-bottom: 20px;
+}
+
+.detalle_servicio_texto {
+  margin-bottom: 20px;
+}
+
+.detalle_servicio_info {
+  list-style: none;
+  padding: 0;
+}
